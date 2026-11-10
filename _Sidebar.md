@@ -7,5 +7,5 @@
 
 ## Предстоящие события
 
-- [События января](https://github.com/parts-unlimited-lab-2026-test-01/Docs/blob/main/Предстоящие-события/События-Января.md)
-- [События февраля](https://github.com/parts-unlimited-lab-2026-test-01/Docs/blob/main/Предстоящие-события/События-Февраля.md)
+- [События января](https://github.com/parts-unlimited-lab-2026-test-01/parts-unlimited/wiki/События-Января)
+- [События февраля](https://github.com/parts-unlimited-lab-2026-test-01/parts-unlimited/wiki/События-Февраля)
